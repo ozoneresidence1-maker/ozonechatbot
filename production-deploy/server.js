@@ -31,16 +31,16 @@ app.use(cors({
 app.use(express.json());
 app.use(express.static('.'));
 
-// Google OAuth2 configuration
+// Google OAuth2 configuration from environment variables
 const oauth2Client = new google.auth.OAuth2(
-    '337503473000-m9cck6m8ng17u58qor3rmq0van5sgt0p.apps.googleusercontent.com',
-    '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',
-    'https://developers.google.com/oauthplayground'
+    process.env.GOOGLE_CLIENT_ID || '',
+    process.env.GOOGLE_CLIENT_SECRET || '',
+    process.env.GOOGLE_REDIRECT_URI || 'https://developers.google.com/oauthplayground'
 );
 
-// Set refresh token
+// Set refresh token from environment variable
 oauth2Client.setCredentials({
-    refresh_token: '1//09Xzvif2PSJwVCgYIARAAGAkSNwF-L9Irn_9ZwKA9XUZL4wIonobVk7mpsgn5YuTfoA_QCV2n9r1udKSX4PaZM5kAJrhjH6aXQSY'
+    refresh_token: process.env.GOOGLE_REFRESH_TOKEN || ''
 });
 
 // Google Calendar API
