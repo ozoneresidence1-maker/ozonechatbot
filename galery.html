@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="zxx">
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="description" content="">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Title -->
+    <title>Ozone Residence</title>
+    <!-- Favicon Icon -->
+    <link rel="shortcut icon" href="assets/images/logos/favicon.png" type="image/x-icon">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="assets/vendor/fontawesome-5.14.0.min.css">
+    <!-- FontAwesome pentru Chatbot -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
+    <!-- Magnific Popup -->
+    <link rel="stylesheet" href="assets/vendor/magnific-popup/css/magnific-popup.min.css">
+    <!-- Nice Select -->
+    <link rel="stylesheet" href="assets/vendor/nice-select/css/nice-select.min.css">
+    <!-- Animate -->
+    <link rel="stylesheet" href="assets/vendor/animate.min.css">
+    <!-- Slick -->
+    <link rel="stylesheet" href="assets/vendor/slick/css/slick.min.css">
+    <!-- Main Style -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+    
+    <!-- Complete styling for logo, header and fonts -->
+    <style>
+        /* Logo styling - larger logo without affecting header height */
+        .logo img {
+            max-height: 45px !important;
+            width: auto !important;
+            transform: scale(1.4) !important;
+            transform-origin: left center !important;
+        }
+        
+        .mobile-logo img {
+            max-height: 40px !important;
+            width: auto !important;
+            transform: scale(1.3) !important;
+            transform-origin: left center !important;
+        }
+        
+        /* Ensure logo container doesn't overflow */
+        .logo-outer,
+        .mobile-logo {
+            overflow: visible !important;
+        }
+        
+        /* Melodrama Bold Font Face */
+        @font-face {
+            font-family: 'Melodrama';
+            src: url('assets/fonts/melodrama/Melodrama-Bold.woff2') format('woff2'),
+                 url('assets/fonts/melodrama/Melodrama-Bold.woff') format('woff'),
+                 url('assets/fonts/melodrama/Melodrama-Bold.ttf') format('truetype'),
+                 url('assets/fonts/melodrama/Melodrama-Bold.eot') format('embedded-opentype');
+            font-weight: 700;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        /* Manrope Font Faces */
+        @font-face {
+            font-family: 'Manrope';
+            src: url('assets/fonts/Manrope/static/Manrope-Light.ttf') format('truetype');
+            font-weight: 300;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        @font-face {
+            font-family: 'Manrope';
+            src: url('assets/fonts/Manrope/static/Manrope-Regular.ttf') format('truetype');
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        @font-face {
+            font-family: 'Manrope';
+            src: url('assets/fonts/Manrope/static/Manrope-Medium.ttf') format('truetype');
+            font-weight: 500;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        @font-face {
+            font-family: 'Manrope';
+            src: url('assets/fonts/Manrope/static/Manrope-SemiBold.ttf') format('truetype');
+            font-weight: 600;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        @font-face {
+            font-family: 'Manrope';
+            src: url('assets/fonts/Manrope/static/Manrope-Bold.ttf') format('truetype');
+            font-weight: 700;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        /* Apply Melodrama Bold to all titles */
+        h1, h2, h3, h4, h5, h6,
+        .section-title h2,
+        .section-title h3,
+        .hero-content h1,
+        .video-content-part h2,
+        .video-content-part h6,
+        .timeline-item .title,
+        .feature-item .title,
+        .about-content h2,
+        .about-content h3,
+        .contact-info h3,
+        .contact-form h3,
+        .blog-item .title,
+        .blog-details h1,
+        .blog-details h2,
+        .blog-details h3,
+        .gallery-title,
+        .project-title,
+        .service-title,
+        .team-member h3,
+        .testimonial-author,
+        .price-title,
+        .faq-title,
+        .cta-title {
+            font-family: 'Melodrama', serif !important;
+            font-weight: 700 !important;
+        }
+        
+        /* Clean styling for hero title */
+        .hero-content h1 {
+            text-shadow: none !important;
+            letter-spacing: normal !important;
+            line-height: normal !important;
+        }
+        
+        .hero-content p {
+            text-shadow: none !important;
+        }
+        
+        /* Apply Manrope to all other text elements */
+        body,
+        p, span, div, a,
+        .section-text,
+        .timeline-content .content,
+        .hero-content p,
+        .video-content-part p,
+        .about-content p,
+        .feature-item p,
+        .contact-info p,
+        .blog-item p,
+        .blog-content p,
+        .footer-content,
+        .nav-link,
+        .btn,
+        .form-control,
+        .form-label,
+        input, textarea, select,
+        .breadcrumb,
+        .pagination,
+        .list-group-item,
+        .card-text,
+        .alert,
+        .badge,
+        .tooltip,
+        .popover,
+        .modal-body,
+        .dropdown-menu,
+        .nav-tabs,
+        .nav-pills,
+        .navbar-text,
+        .text-muted,
+        .small,
+        .lead {
+            font-family: 'Manrope', sans-serif !important;
+        }
+    </style>
+</head>
+<body>
+    <div class="page-wrapper">
+
+        <!-- Preloader -->
+        <div class="preloader"><div class="custom-loader"></div></div>
+
+        <!-- main header -->
+        <header class="main-header">
+            <!--Header-Upper-->
+            <div class="header-upper">
+                <div class="container clearfix">
+
+                    <div class="header-inner rel d-flex align-items-center">
+                        <div class="logo-outer">
+                            <div class="logo"><a href="/"><img src="assets/images/logos/logo.png" alt="Logo" title="Logo"></a></div>
+                        </div>
+
+                        <div class="nav-outer mx-auto clearfix">
+                            <!-- Main Menu -->
+                            <nav class="main-menu navbar-expand-lg">
+                                <div class="navbar-header py-10">
+                                   <div class="mobile-logo">
+                                       <a href="/">
+                                            <img src="assets/images/logos/logo.png" alt="Logo" title="Logo">
+                                       </a>
+                                   </div>
+                                   
+                                    <!-- Toggle Button -->
+                                    <button type="button" class="navbar-toggle" data-bs-toggle="collapse" data-bs-target=".navbar-collapse">
+                                        <span class="icon-bar"></span>
+                                        <span class="icon-bar"></span>
+                                        <span class="icon-bar"></span>
+                                    </button>
+                                </div>
+
+                                <div class="navbar-collapse collapse clearfix">
+                                    <ul class="navigation onepage clearfix">
+                                        <li><a href="/">Acasă</a></li>
+                                        <li><a href="/despre-noi">Despre Noi</a></li>
+                                        <li><a href="/proiecte">Proiecte</a></li>
+                                        <li><a href="/galerie">Galerie</a></li>
+                                        <li><a href="/blog">Actualități</a></li>
+
+                                    </ul>
+                                   
+                                       
+                                       
+                                    </ul>
+                                </div>
+
+                            </nav>
+                            <!-- Main Menu End-->
+                        </div>
+                        
+                        <!-- Menu Button -->
+                        <div class="menu-btns">
+                           <a href="#" onclick="event.preventDefault(); window.improvedChatWidget && window.improvedChatWidget.toggleChat(); return false;" class="theme-btn style-three">Contactează-ne <i class="far fa-comment-dots"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--End Header Upper-->
+        </header>
+       
+        <!-- Banner Section Start -->
+        <section class="banner-area pt-220 pb-250 rpt-150 rpb-100 corner-shapes-wrap" style="background-image: url(assets/images/background/galerie.jpg);">
+            <div class="corner-shapes"></div>
+            <div class="container container-1170 pb-200 rpb-0">
+                <div class="row align-items-center justify-content-between">
+                    <div class="col-xl-7 col-lg-8">
+                        <div class="banner-content rmb-65 wow fadeInUp delay-0-2s">
+                            <nav aria-label="breadcrumb" class="mb-35 rmb-20">
+                               
+                            </nav>
+                            <h1>Galerie Foto</h1>
+                            <p>Descoperă proiectele noastre prin ochii noștri. De la șantier până la finisaje, fiecare imagine spune o poveste despre calitatea și atenția la detalii.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Banner Section End -->
+
+        <!-- Gallery Filter Area Start -->
+        <section class="gallery-filter-area pt-120 pb-90">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="section-title text-center mb-60 wow fadeInUp delay-0-2s">
+                            <span class="sub-title mb-15">Galerie</span>
+                            <h2>Explorează proiectele noastre</h2>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Grid -->
+                <div class="row gallery-grid">
+                    <!-- Construction Images -->
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-2s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a1.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a1.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-3s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a2.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a2.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-4s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a3.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a3.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-5s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a4.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a4.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-6s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a5.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a5.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-7s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a6.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a6.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-8s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a7.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a7.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-9s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a8.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a8.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-10s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a9.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a9.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-11s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a10.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a10.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-12s">
+                        <div class="gallery-image">
+                                <img src="assets/images/galery/a11.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a11.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-13s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a12.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a12.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-14s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a13.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a13.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-15s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a14.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a14.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-16s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a15.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a15.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-17s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a16.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a16.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-18s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a17.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a17.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-19s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a18.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a18.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-20s">
+                        <div class="gallery-image">
+                                        <img src="assets/images/galery/a19.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a19.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-21s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a20.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a20.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-22s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a21.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a21.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-23s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a22.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a22.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-24s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a23.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a23.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-25s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a24.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a24.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-26s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a25.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a25.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-27s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a26.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a26.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-28s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a27.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a27.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-29s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a28.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a28.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-30s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a29.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a29.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-31s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a30.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a30.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-32s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a31.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a31.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-33s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a32.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a32.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-34s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a33.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a33.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-35s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a34.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a34.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-36s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a35.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a35.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-37s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a36.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a36.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-38s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a37.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a37.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-39s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a38.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a38.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-40s">
+                        <div class="gallery-image">
+                                            <img src="assets/images/galery/a39.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a39.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-xl-4 col-lg-6 col-md-6 gallery-item construction wow fadeInUp delay-0-41s">
+                        <div class="gallery-image">
+                            <img src="assets/images/galery/a40.jpg" alt="Construcție Ozone Residence">
+                            <div class="gallery-overlay">
+                                <a href="assets/images/galery/a40.jpg" class="gallery-popup">
+                                    <i class="fas fa-search-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+      
+                </div>
+            </div>
+        </section>
+        <!-- Gallery Filter Area End -->
+        
+        <!-- footer area start -->
+ <footer class="main-footer rel z-1">
+    <div class="footer-top pt-120 pb-190" style="background-image: url(assets/images/footer/footer-top-bg.jpg);">
+        <div class="container">
+            <div class="row gap-100 justify-content-center">
+                <div class="col-xl-4 col-lg-7">
+                    <div class="section-title text-white mb-50">
+                        <span class="sub-title mb-50 rmb-20">Contactează-ne</span>
+                        <h2>Vrei să ne vizitezi?</h2>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-5">
+                    <div class="footer-top-text mb-50">
+                        Str. Ioan Popasu nr. 42, Brașov <br>
+                        <a class="d-inline-block mt-30" href="https://www.google.com/search?q=Str.%20Ioan%20Popasu%2042%2C%20Brașov%20500170&shndl=40&shdeb=TYPE_GEOCODED_ADDRESS&source=sh%2Fx%2Floc%2Fgeo%2Fm1%2F1&kgs=c74511c9d6ffd7bc"><small><i class="fas fa-location"></i>Vezi pe Hartă</small></a>
+                    </div>
+                </div>
+                <div class="col-xl-3">
+                    <div class="footer-top-text mb-50">
+                        <a href="callto:+40753 801 801">0753 801 801</a><br>
+                        <a href="mailto:office@ozoneresidence.ro">office@ozoneresidence.ro</a><br>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+   
+    <div class="footer-bottom pt-100 pb-70">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-2 col-md-4">
+                    <div class="footer-logo mb-50 text-center text-md-start">
+                        <a href="/"><img src="assets/images/logos/logo-two.png" alt="Logo"></a>
+                    </div>
+                </div>
+                <div class="col-xl-5 col-md-8">
+                    <div class="footer-text text-white mb-50 text-center text-md-start">© 2025 Ozone Residence. Toate drepturile rezervate </div>
+                </div>
+                <div class="col-xl-2 col-md-4">
+                   <div class="footer-social text-center text-md-start">
+                        <div class="social-style-one mb-50">
+                            <a href="https://www.facebook.com/profile.php?id=61578977754343"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.tiktok.com/@ozoneresidencebrasov"><i class="fab fa-tiktok"></i></a>
+                            <a href="https://www.instagram.com/ozoneresidencebrasov"><i class="fab fa-instagram"></i></a>
+                        </div>
+                   </div>
+                </div>
+               
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- footer area end -->
+        
+        
+        <!-- Scroll Top Button -->
+        <button class="scroll-top scroll-to-target" data-target="html"><span class="fas fa-angle-double-up"></span></button>
+
+    </div>
+    <!--End pagewrapper-->
+   
+    
+    <!-- Jquery -->
+    <script src="assets/vendor/jquery-3.6.0.min.js"></script>
+    <!-- Popper -->
+    <script src="assets/vendor/bootstrap/js/popper.min.js"></script>
+    <!-- Bootstrap -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.min.js"></script>
+    <!-- Appear Js -->
+    <script src="assets/vendor/appear.min.js"></script>
+    <!-- Slick -->
+    <script src="assets/vendor/slick/js/slick.min.js"></script>
+    <!-- Magnific Popup -->
+    <script src="assets/vendor/magnific-popup/js/jquery.magnific-popup.min.js"></script>
+    <!-- Nice Select -->
+    <script src="assets/vendor/nice-select/js/jquery.nice-select.min.js"></script>
+    <!-- Image Loader -->
+    <script src="assets/vendor/imagesloaded.pkgd.min.js"></script>
+    <!-- Circle Progress -->
+    <script src="assets/vendor/circle-progress.min.js"></script>
+    <!-- Isotope -->
+    <script src="assets/vendor/isotope.pkgd.min.js"></script>
+    <!--  WOW Animation -->
+    <script src="assets/vendor/wow.min.js"></script>
+    <!-- Custom script -->
+    <script src="assets/js/script.js"></script>
+    
+    <!-- Gallery Scripts -->
+    <script>
+        $(document).ready(function() {
+            // Initialize Isotope for filtering
+            var $grid = $('.gallery-grid').isotope({
+                itemSelector: '.gallery-item',
+                layoutMode: 'fitRows'
+            });
+            
+            // Filter items on button click
+            $('.filter-btn').on('click', function() {
+                var filterValue = $(this).attr('data-filter');
+                $('.filter-btn').removeClass('active');
+                $(this).addClass('active');
+                $grid.isotope({ filter: filterValue });
+            });
+            
+            // Initialize Magnific Popup for lightbox
+            $('.gallery-popup').magnificPopup({
+                type: 'image',
+                gallery: {
+                    enabled: true,
+                    navigateByImgClick: true,
+                    preload: [1, 2]
+                },
+                image: {
+                    titleSrc: function(item) {
+                        return item.el.attr('alt');
+                    }
+                }
+            });
+        });
+    </script>
+    
+    <!-- Chatbot Implementation -->
+    <!-- Chatbot Configuration -->
+    <script src="assets/js/chatbot-config.js"></script>
+    <!-- Improved Chatbot Widget -->
+    <script src="assets/js/chatbot-improved.js"></script>
+
+</body>
+</html>
